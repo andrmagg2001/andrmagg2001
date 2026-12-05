@@ -1,41 +1,56 @@
-<h2>👋 Hi, I’m Andrea Maggiore</h2>
+<h2>👋 Hi, I'm Andrea Maggiore</h2>
 
 <p>
-M.Sc. Computer Science @ Sapienza University of Rome (expected <b>Jul 2026</b>) • Rome 🇮🇹<br/>
-I’m focused on <b>Audio ML</b>, <b>Multimodal Learning</b>, and <b>Generative Models</b>, aiming for a <b>Ph.D.</b> after graduation.
+<b>Cloud Engineer</b> @ Atlas Reply • Rome 🇮🇹<br/>
+M.Sc. in Computer Science @ Sapienza University of Rome<br/>
+I build and run cloud infrastructure on <b>AWS</b> and <b>Kubernetes</b>, with a background in <b>Deep Learning</b> and <b>Generative Models for audio & music</b>.
 </p>
 
 ---
 
-### 🔬 Research interests
-- **Audio & Music ML** (representation learning, generation, restoration)
-- **Multimodal learning** (audio + visual / audio + symbolic)
-- **Generative modeling** (Transformer-based sequence modeling, conditioning)
-- **Reproducible ML systems** (clean pipelines, configs, experiments)
-
-### 🎓 Thesis (WIP)
-**Guitar2Band AI** — a system that recognizes **tempo (BPM)** and **instrument context** and generates a **real-time musical accompaniment** a musician can play over.  
-*Status:* under active development (repo will be public when stable).
+### ☁️ What I do
+- **Cloud infrastructure** on AWS: EKS / Kubernetes clusters, microservice deployments, TLS certificate management
+- **Infrastructure as Code** with Terraform, CI/CD and automation pipelines
+- **Machine Learning** in PyTorch: sequence modeling, audio representation learning, generative models
 
 ---
 
-### 🚀 Featured project
-- **LipSound (AVSE)** — Audio-Visual Speech Enhancement *(audio + lip video)*  
-  Repo: **https://github.com/andrmagg2001/Multimodal**  
-  *Goal:* enhance noisy speech using visual cues from lip movements.
+### 🎸 Featured: Conditional Music Generation
+**M.Sc. thesis** — *Conditional Music Generation from Guitar Performances using Deep Neural Networks*  
+Takes raw guitar audio and generates a coherent **multi-instrument MIDI accompaniment** (drums, bass, harmony) conditioned on what you play.
 
+- **Perception:** `ResMelNet`, a residual CNN with Squeeze-and-Excitation blocks for genre classification (**94.2%** val. accuracy, 8 genres) + DSP for BPM and chord extraction
+- **Generation:** causal autoregressive **Transformer** (25.4M params, 8 layers × 8 heads) over MIDI, conditioned via prepended control tokens
+- **Sub-token MIDI encoding** (Role / Start / End / Pitch / Velocity): vocabulary reduced from **419,255 → 467 tokens (~900×)**
+- Trained on a curated MIDI set + the **Lakh MIDI Dataset** (~111k files): test perplexity **1.62**
 
----
-
-### 🛰️ Experience snapshot
-- Aerospace software engineering (Galileo-related context): reliability, correctness, testing, integration in multidisciplinary teams  
-- Built internal automation tooling that significantly reduced manual validation effort *(not publicly shareable)*
-
----
-
-### 🧰 Tech (core)
-**Python • PyTorch • C/C++ • SQL (PostgreSQL) • Git • Docker**  
-Also used: Java, Swift, Azure/AWS, LaTeX, Ada
+🔗 [Conditional-Music-Generation](https://github.com/andrmagg2001/Conditional-Music-Generation)
 
 ---
 
+### ⚽ Featured: FindFields
+Sports field booking platform for **iOS, Android and web**, co-founded under **MaPaSoftware**. Live on the App Store with partner sports centers onboarded.
+
+- **Frontend:** Swift / SwiftUI, Sign in with Apple
+- **Backend:** Python / Flask + PostgreSQL on **Azure**
+- Full release cycle: TestFlight beta, App Store review, Google Play closed testing
+
+---
+
+### 🛰️ Experience
+- **Atlas Reply** — Cloud Engineer: AWS, EKS / Kubernetes, Terraform, infrastructure for enterprise clients
+- **Aerospace software** (Galileo satellite navigation context) — embedded software, validation and testing in multidisciplinary teams; built internal automation tooling that significantly cut manual validation effort
+- **Embedded systems** — C/C++ firmware project
+
+---
+
+### 🧰 Tech stack
+**Cloud & DevOps:** AWS • Kubernetes (EKS) • Terraform • Docker • Azure • Linux  
+**ML:** Python • PyTorch • librosa • NumPy  
+**Dev:** Swift / SwiftUI • Flask • PostgreSQL • C/C++ • Git
+
+---
+
+<p align="center">
+📫 Let's connect on <a href="https://www.linkedin.com/">LinkedIn</a>
+</p>
